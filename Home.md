@@ -1,7 +1,7 @@
-# Welcome to the Mancala About Page. Below, are a variety of images from the project!
+# Welcome to the Mancala About Page! Below, are a variety of images from the project.
 ### Written by Andrew Rimpici.
 
-This program was a programming project for my AP Computer Science course during my senior year in high school. The project lasted for a week and was a fantastic experience as it allowed me to gain skills in team management, interpersonal relations, and deadline management.
+This program was the final assignment for my AP Computer Science course during my senior year in high school. The project lasted for a week and was a fantastic experience as it allowed me to gain skills in team management, interpersonal relations, and deadline management.
 
 ![](http://andrewrimpici.com/sloverse/github_pictures/mancala/Title_Menu.png)
 This is the title screen. It features four different options as well as a title image and background image.
@@ -41,7 +41,7 @@ When highlighting over a cup, the game shows how many gems there are in the cup.
 ![](http://andrewrimpici.com/sloverse/github_pictures/mancala/Play_Screen7.png)
 
 ![](http://andrewrimpici.com/sloverse/github_pictures/mancala/Play_Screen8.png)
-The winning screen for that game. It looks like Andy won this one!
+The winning screen. It looks like Andy won this one!
 
 --------------------------------------------------------------------------------
 
