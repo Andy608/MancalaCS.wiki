@@ -45,7 +45,7 @@ The winning screen. It looks like Andy won this one!
 
 --------------------------------------------------------------------------------
 
-Originally, this program was written using the Java programming language with Swing over a period of one week. If I were to rewrite this program now, I would use my knowledge of OpenGL with C++ or LWJGL with Java to implement the images using shaders instead of having everything on the CPU side. Moving the graphics work over to the GPU would greatly increase the performance of this program, but I think this was an amazing learning experience for me as a senior in high school to accomplish this feat.
+Originally, this program was written using the Java programming language with Swing over a period of one week. If I were to rewrite this program now, I would use my knowledge of OpenGL with C++ or LWJGL with Java to implement the images using shaders instead of having everything on the CPU side. Moving the graphics work over to the GPU would greatly increase the performance of this program, but I think this was an amazing learning experience for me as a junior in high school to accomplish this feat.
 
 
 Group members include:
