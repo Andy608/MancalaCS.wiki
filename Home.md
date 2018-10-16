@@ -1,7 +1,7 @@
 # Welcome to the Mancala About Page! Below, are a variety of images from the project.
 ### Written by Andrew Rimpici.
 
-This program was the final assignment for my AP Computer Science course during my senior year in high school. The project lasted for a week and was a fantastic experience as it allowed me to gain skills in team management, interpersonal relations, and deadline management.
+This program was one of the final assignments for my AP Computer Science course during my junior year in high school. The project lasted for a week and was a fantastic experience as it allowed me to gain skills in team management, interpersonal relations, and deadline management.
 
 ![](http://andrewrimpici.com/sloverse/github_pictures/mancala/Title_Menu.png)
 This is the title screen. It features four different options as well as a title image and background image.
